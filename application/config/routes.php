@@ -54,7 +54,7 @@ $route['rka_pendapatan_penyusunan']           = "rka_rancang/rka_pendapatan_peny
 $route['preview_pendapatan_penyusunan/(:any)']       = "rka_rancang/preview_pendapatan_penyusunan/"; //OK
 $route['preview_rka0_penyusunan_org/(:any)']       = "rka_rancang/preview_rka0_penyusunan_org/"; //OK
 $route['rka_belanja_skpd']                 = "rka_rancang/rka22_penyusunan"; //OK
-$route['preview_rka22_penyusunan/(:any)']         = "Rka_rancang/preview_rka22_penyusunan/"; //OK
+$route['preview_rka22_penyusunan/(:any)']         = "rka_rancang/preview_rka22_penyusunan/"; //OK
 $route['rka_rincian_belanja_skpd']             = "rka_rancang/rka221_penyusunan"; //OK
 $route['preview_rka221_penyusunan/(:any)']         = "rka_rancang/preview_rka221_penyusunan/"; //OK
 $route['daftar_kegiatan_penyusunan/(:any)']       = "rka_rancang/daftar_kegiatan_penyusunan/"; //OK
@@ -87,7 +87,7 @@ $route['preview_rka_skpd_penetapan_org/(:any)']     = "rka_penetapan/preview_rka
 $route['rka_pendapatan_penetapan']             = "rka_penetapan/rka_pendapatan_penetapan"; //OK
 $route['preview_pendapatan_penetapan/(:any)']       = "rka_penetapan/preview_pendapatan_penetapan/"; //OK
 $route['rka_belanja_skpd_penetapan']           = "rka_penetapan/rka_belanja_skpd_penetapan";
-$route['preview_rka_belanja_skpd_penetapan/(:any)']   = "Rka_penetapan/preview_rka_belanja_skpd_penetapan/";
+$route['preview_rka_belanja_skpd_penetapan/(:any)']   = "rka_penetapan/preview_rka_belanja_skpd_penetapan/";
 $route['rka_rincian_belanja_skpd_penetapan']      = "rka_penetapan/rka_rincian_belanja_skpd_penetapan";
 $route['preview_rincian_belanja_skpd_penetapan/(:any)'] = "rka_penetapan/preview_rincian_belanja_skpd_penetapan/";
 $route['daftar_kegiatan_penetapan/(:any)']         = "rka_penetapan/daftar_kegiatan_penetapan/";
@@ -126,7 +126,7 @@ $route['tambah_rka_sempurna2']                     = "rka_penyempurnaan2/tambah_
 //REALISASI FISIk
 $route['realisasi_fisik']         = "tukd/realisasi_fisik";
 // PENDAPATAN
-$route['pendapatan_penetapan']         = "Penetapan";
+$route['pendapatan_penetapan']         = "penetapan";
 $route['sts_kas']                    = "tukd/sts_kas";
 $route['lap_trm_str']                    = "tukd/lap_trm_str";
 $route['spj_terima']                    = "tukd/spj_terima";
@@ -135,40 +135,40 @@ $route['kembali_panjar']                    = "tukd/kembalipanjar";
 $route['sts_belanja']                    = "tukd/sts_belanja";
 
 //PENERIMAAN
-$route['penerimaan_piutang']         = "Penerimaan/penerimaan_piutang";
-$route['penerimaan']             = "Penerimaan/penerimaan_skpd";
+$route['penerimaan_piutang']         = "penerimaan/penerimaan_piutang";
+$route['penerimaan']             = "penerimaan/penerimaan_skpd";
 
 // Penyetoran pendapatan
-$route['penyetoran_piutang']         = "Penerimaan/penyetoran_piutang";
-$route['penyetoran']             = "Penyetoran/penyetorans";
+$route['penyetoran_piutang']         = "penerimaan/penyetoran_piutang";
+$route['penyetoran']             = "penyetoran/penyetorans";
 
 //PENGELUARAN
-$route['penagihan_prov']           = "Penagihan/penagihan_skpd";
+$route['penagihan_prov']           = "penagihan/penagihan_skpd";
 
 $route['kontrak']              = "master/mkontrak";
-$route['penagihan']             = "Penagihan/penagihanskpd";
+$route['penagihan']             = "penagihan/penagihanskpd";
 
-$route['spp_up']               = "Spp/sppup";
-$route['spp_ls']               = "Spp/sppls";
-$route['spp_tu']               = "Spp/spptu";
-$route['spp_gu']               = "Spp/sppgu";
-$route['spm_ar']               = "Spm/spm1";
+$route['spp_up']               = "spp/sppup";
+$route['spp_ls']               = "spp/sppls";
+$route['spp_tu']               = "spp/spptu";
+$route['spp_gu']               = "spp/sppgu";
+$route['spm_ar']               = "spm/spm1";
 
-$route['register_spp']             = "Spp/reg_spp";
+$route['register_spp']             = "spp/reg_spp";
 
-$route['sp2d_skpd']             = "Sp2d/sp2dskpd";
-$route['terima_sp2d']             = "Sp2d/terima_sp2d";
-$route['cair_sp2d_skpd']           = "Sp2d/sp2d_cair";
-$route['kartu_kendali']           = "Sp2d/kartu_kendali";
+$route['sp2d_skpd']             = "sp2d/sp2dskpd";
+$route['terima_sp2d']             = "sp2d/terima_sp2d";
+$route['cair_sp2d_skpd']           = "sp2d/sp2d_cair";
+$route['kartu_kendali']           = "sp2d/kartu_kendali";
 
 // SPP GU NIHIL
-$route['spp_gu_nihil']         = "Spp/sppgunihil";
+$route['spp_gu_nihil']         = "spp/sppgunihil";
 
 $route['cetak_kartukendali']           = "cetak_kartukendali/index";
 
 //koreksi
-$route['koreksi_transaksi']                         = "koreksi/transout_koreksi";
-$route['koreksi_transaksi_nominal']                    = "koreksi/transout_koreksi2";
+$route['koreksi_transaksi']                         = "Koreksi/transout_koreksi";
+$route['koreksi_transaksi_nominal']                    = "Koreksi/transout_koreksi2";
 
 //EDIT SPP SPM
 $route['editsppspm']           = "editsppspm/index";
@@ -189,19 +189,19 @@ $route['validasi_setor_simpanan_bidang']   = "cms/validasi_setor_simpanan_bidang
 $route['ambil_bank_bidang']         = "cms/ambil_bank_bidang";
 
 // TUNAI
-$route['ambil_simpanan']           = "Tunai/ambil_simpanan_ar";
-$route['transout']               = "Tunai/transout";
+$route['ambil_simpanan']           = "tunai/ambil_simpanan_ar";
+$route['transout']               = "tunai/transout";
 
 $route['setor_simpanan'] = "tukd/setor_simpanan";
 
 //cetak tukd
-$route['bku']               = "Cetak_tukd/bku";
+$route['bku']               = "cetak_tukd/bku";
 $route['dth']                 = "tukd/dth";
 $route['spj']               = "cetak_spj/index";
 $route['buku_simpanan_bank']       = "cetak_bukubank/index";
-$route['buku_tunai']           = "Cetak_buku_tunai/index";
-$route['buku_pajak']           = "Cetak_pajak/index";
-$route['rincian_objek']         = "Cetak_rincian_objek/index";
+$route['buku_tunai']           = "cetak_buku_tunai/index";
+$route['buku_pajak']           = "cetak_pajak/index";
+$route['rincian_objek']         = "cetak_rincian_objek/index";
 
 
 //pindahbuku
@@ -214,10 +214,10 @@ $route['trmpot_pndhbank']             = "tunai_trmpot/trmpot_pndhbank";
 $route['strpot']               = "setor/strpot";
 
 // SPD
-$route['cetak_spd'] = 'SPDController/index';
+$route['cetak_spd'] = 'sPDController/index';
 
 //LPJ
-$route['lpj_tu']                   = "Lpj/tu";
+$route['lpj_tu']                   = "lpj/tu";
 $route['lpjup']                    = "lpj/up";
 $route['lpjup_unit']             = "lpj/up_unit";
 $route['validasi_lpj_unit']     = "lpj/validasi_up_unit";
@@ -233,9 +233,9 @@ $route['validasi_kegiatan']         = "mapping/validasi_kegiatan";
 $route['ganti_password']           = "master/ganti_pass";
 $route['kontrak']               = "master/mkontrak";
 
-$route['index'] = "index";
-$route['login'] = "login";
-$route['logout'] = "logout";
+$route['index'] = "welcome/index";
+$route['login'] = "welcome/login";
+$route['logout'] = "welcome/logout";
 $route['404_override'] = 'my404';
 
 // JKN
